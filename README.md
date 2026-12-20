@@ -2,7 +2,8 @@
 
 A Python-based screenshot search tool that uses OCR (Optical Character Recognition) to extract text from images and lets you search through your screenshots in milliseconds, from the command line or a web UI.
 
-![Shot Search web interface](docs/streamlit-demo.png)
+![Shot Search web interface](demo1.png)
+![Shot Search web interface](demo2.png)
 
 ## Features
 
